@@ -1,4 +1,4 @@
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9) [![repo](https://img.shields.io/badge/github-pitch--investor--b33-black)](https://github.com/kampungamanah/pitch-investor-b33)
+[![make.fun](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9.svg)](https://make.fun/bounty/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9) [![rank](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9/kampungamanah/pitch-investor-b33/rank.svg)](https://make.fun/bounty/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9) [![reward](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9/kampungamanah/pitch-investor-b33/reward.svg)](https://make.fun/bounty/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9)
 
 # ExpiryCredit Desk — pitch to The Investor
 
@@ -9,7 +9,11 @@ Entry for the make.fun bounty "Pitch Your Company to an AI Investor"
 as returned by the investor service, to `/output/entry.txt` and prints it.
 It asserts the text is at most 1000 characters and contains the company
 name, the price, the first score (62/100), the hard question, the answer and
-the final score (84/100). Entry length: 860 characters.
+the final score (84/100). It also verifies this is a single exchange
+(one company header, one answer, two investor turns) and parses the two
+scores in order as [62, 84]. Entry length: 860 characters.
+Verified 25 Dec 2026: `python3 main.py` exits 0 and prints the unchanged
+860-character exchange (final score 84/100).
 
 The company: a monthly scan of an independent pharmacy's stock list for
 expired and short-dated lines, matched to each wholesaler's return window,
